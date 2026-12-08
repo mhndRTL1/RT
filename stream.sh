@@ -10,7 +10,7 @@ TITLE_AR="بث دربحه"
 SUBTITLE_AR="تكبيس عشان البث يستمر وما ينحضر"
 UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
-RESTREAM_KEY="${RESTREAM_KEY:-re_12688978_event4bf619a154df42af8e26e9da0d357d80}"
+RESTREAM_KEY="${RESTREAM_KEY:-re_12394050_event67e185b829014094a368d4e64b5c4241}"
 [ -z "$RESTREAM_KEY" ] && { echo "❌ مفتاح Restream فارغ"; exit 1; }
 
 RESTREAM_URL="rtmp://live.restream.io/live/$RESTREAM_KEY"
